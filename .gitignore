@@ -1,0 +1,12 @@
+# Python virtual environments
+.venv/
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+
+# Experiment artifacts
+results/
+
+# Local editor settings
+.vscode/
